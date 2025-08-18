@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+:root {
+    --cor-fundo: #003a5b;        /* Azul escuro, inspirado nas cores da FIFA */
+    --cor-principal: #009c3b;    /* Verde representando o campo */
+    --cor-secundaria: #ffb916;   /* Amarelo das seleções */
+    --cor-destaque: #a11212;     /* Vermelho inspirado nas seleções vibrantes */
+    --cor-texto: #ffffff;        /* Branco, para contrastar com o fundo */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+
+.caixa-principal,
+.caixa-inicio {
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+h1, h2, .caixa-perguntas, .caixa-resultado {
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+h1 {
+    color: var(--cor-destaque);
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--cor-secundaria);
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 300px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+button:hover {
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+}
+
+.caixa-alternativas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.caixa-resultado {
+    display: none;
+    margin-top: 20px;
+}
+
+.caixa-resultado.mostrar {
+    display: block;
+}
+
+.esconder {
+    display: none;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Leonardo Estevam</title>
+</head>
+
+<body>
+     <!-- Caixa de início para pedir o nome do jogador -->
+     <div class="caixa-inicio">
+        <h2>Bem-vindo à Copa do Mundo 2026!</h2>
+        <label for="nome-jogador">Digite seu nome para começar:</label>
+        <input type="text" id="nome-jogador" placeholder="Ex: João">
+        <button class="comecar-btn">Começar</button>
+    </div>
+
+    <!-- Caixa principal do jogo -->
+    <div class="caixa-principal esconder">
+        <h1>A Copa do Mundo 2026: Você Decide o Futuro do Futebol</h1>
+        <div class="caixa-perguntas"></div>
+        <div class="caixa-alternativas"></div>
+        <div class="caixa-resultado">
+            <p class="texto-resultado"></p>
+            <button class="novamente-btn">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/aleatorio.js"></script>
+    <script type="module" src="js/perguntas.js"></script>
+    <script type="module" src="js/script.js"></script>
+</body>
+
+</html>
